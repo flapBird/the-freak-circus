@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Freak Circus — Blog</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/tfc/tokens.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Courier+Prime&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body)}
+a{color:inherit;text-decoration:none}
+.container{width:min(1180px,calc(100% - 48px));margin-inline:auto}
+.kicker{font-family:var(--font-mono);font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.text-link{color:var(--gold);font:600 16px var(--font-body)}
+.tag{display:inline-flex;align-items:center;min-height:30px;padding:.35rem .65rem;border:1px solid rgba(154,103,255,.38);border-radius:var(--radius-pill);color:var(--tag-text);background:rgba(154,103,255,.11);font:700 12px var(--font-ui);letter-spacing:.02em}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:var(--radius-pill);border:1px solid var(--border);color:var(--muted);background:var(--surface);font:400 14px var(--font-ui)}
+.pill[aria-current]{color:var(--on-dark-glass);background:var(--violet-deep);border-color:#ac84e5}
+.cover-glyph{font-family:var(--font-display);font-size:56px;color:var(--gold-deep);opacity:.8}
+</style>
+</helmet>
+
+<div style="width:100%;max-width:1440px;margin-inline:auto;background:var(--bg) radial-gradient(circle at 15% -10%,rgba(154,103,255,.12),transparent 34%)">
+
+  <!-- HEADER -->
+  <header style="height:64px;display:flex;align-items:center;border-bottom:1px solid var(--border);background:rgba(7,7,12,.85)">
+    <div class="container" style="display:flex;align-items:center;gap:32px">
+      <a href="#" style="font-family:var(--font-display);font-size:17px;letter-spacing:.04em;background:linear-gradient(100deg,#fff 8%,#ff9b82 55%,#e85a91);-webkit-background-clip:text;background-clip:text;color:transparent">THE FREAK CIRCUS</a>
+      <nav style="display:flex;gap:22px;margin-left:auto;font:750 15px var(--font-ui)">
+        <a href="#" style="color:var(--muted)">Home</a>
+        <a href="#" style="color:var(--muted)">Characters</a>
+        <a href="#" style="color:var(--muted)">Wiki</a>
+        <a href="#" style="color:var(--muted)">Day 3</a>
+        <a href="#" style="color:var(--muted)">Fan Art</a>
+        <a href="#" style="color:var(--muted)">Community</a>
+        <a href="#" style="color:var(--ink);border-bottom:2px solid var(--gold);padding-bottom:2px">Blog</a>
+        <a href="#" style="color:var(--muted)">Download</a>
+      </nav>
+      <button style="min-height:40px;padding:0 14px;border-radius:var(--radius-pill);border:1px solid var(--border);background:var(--surface);color:var(--ink);font:400 13px var(--font-mono);cursor:pointer">EN ▾</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <header style="padding:56px 0 48px;border-bottom:1px solid var(--border);text-align:center;background:radial-gradient(circle at 80% 0,rgba(154,103,255,.18),transparent 32%),var(--surface-hero)">
+    <div class="container">
+      <p class="kicker" style="margin:0 0 12px">The library</p>
+      <h1 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:48px;color:var(--ink)">Guides &amp; Articles</h1>
+      <p style="max-width:680px;margin:14px auto 0;font:400 20px/1.6 var(--font-body);color:var(--muted)">Practical player guides, build explainers, and careful fact checks — written with clear scope and no invented story claims.</p>
+    </div>
+  </header>
+
+  <!-- LIST -->
+  <section style="padding:64px 0 80px">
+    <div class="container">
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="pill" href="#" aria-current="page">All articles</a>
+        <a class="pill" href="#">Walkthroughs</a>
+        <a class="pill" href="#">Endings</a>
+        <a class="pill" href="#">Downloads</a>
+        <a class="pill" href="#">Fact checks</a>
+        <a class="pill" href="#">Development</a>
+      </div>
+      <p style="margin:24px 0 0;font:400 16px var(--font-body);color:var(--muted)">All articles · 15 posts</p>
+
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:28px">
+        <a href="#" style="display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--border);border-radius:var(--radius-lg);background:linear-gradient(155deg,var(--surface-raised),#0d0c13);box-shadow:var(--card-rest)">
+          <div style="position:relative;aspect-ratio:16/10;background:radial-gradient(circle at 24% 18%,rgba(154,103,255,.16),transparent 46%),radial-gradient(circle at 82% 88%,rgba(139,26,26,.28),transparent 52%),var(--surface-inset);display:grid;place-items:center">
+            <span class="cover-glyph" aria-hidden="true">✦</span>
+          </div>
+          <div style="padding:20px;display:flex;flex-direction:column;gap:10px;flex:1">
+            <div style="display:flex;gap:7px;flex-wrap:wrap"><span class="tag">Walkthrough</span><span class="tag">Saves</span></div>
+            <span style="font:750 19px/1.3 var(--font-ui);color:var(--ink)">The Freak Circus Day 2 Walkthrough: Tents, Saves, and the Bad Ending</span>
+            <span style="font:400 16px/1.6 var(--font-body);color:var(--muted)">A careful route through Day 2 — what to visit, when to save, and how the ending triggers.</span>
+            <span style="margin-top:auto;padding-top:8px;font:400 14px var(--font-body);color:var(--muted)">October 20, 2026 · 10 min read</span>
+          </div>
+        </a>
+        <a href="#" style="display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--border);border-radius:var(--radius-lg);background:linear-gradient(155deg,var(--surface-raised),#0d0c13);box-shadow:var(--card-rest)">
+          <div style="position:relative;aspect-ratio:16/10;background:radial-gradient(circle at 78% 22%,rgba(232,90,145,.14),transparent 46%),radial-gradient(circle at 12% 88%,rgba(74,25,66,.5),transparent 52%),var(--surface-inset);display:grid;place-items:center">
+            <span class="cover-glyph" aria-hidden="true">✧</span>
+          </div>
+          <div style="padding:20px;display:flex;flex-direction:column;gap:10px;flex:1">
+            <div style="display:flex;gap:7px;flex-wrap:wrap"><span class="tag">Fact check</span><span class="tag">Guides</span></div>
+            <span style="font:750 19px/1.3 var(--font-ui);color:var(--ink)">How to Read Fan Guides Without Getting Misinformation</span>
+            <span style="font:400 16px/1.6 var(--font-body);color:var(--muted)">Sort any guide's claims into implemented, planned and unverified — and spot the common errors.</span>
+            <span style="margin-top:auto;padding-top:8px;font:400 14px var(--font-body);color:var(--muted)">October 19, 2026 · 6 min read</span>
+          </div>
+        </a>
+        <a href="#" style="display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--border);border-radius:var(--radius-lg);background:linear-gradient(155deg,var(--surface-raised),#0d0c13);box-shadow:var(--card-rest)">
+          <div style="position:relative;aspect-ratio:16/10;background:radial-gradient(circle at 30% 80%,rgba(154,103,255,.2),transparent 46%),radial-gradient(circle at 85% 15%,rgba(139,26,26,.24),transparent 52%),var(--surface-inset);display:grid;place-items:center">
+            <span class="cover-glyph" aria-hidden="true">✩</span>
+          </div>
+          <div style="padding:20px;display:flex;flex-direction:column;gap:10px;flex:1">
+            <div style="display:flex;gap:7px;flex-wrap:wrap"><span class="tag">Endings</span><span class="tag">Version 0.2</span></div>
+            <span style="font:750 19px/1.3 var(--font-ui);color:var(--ink)">Why The Freak Circus Only Has One Ending Right Now</span>
+            <span style="font:400 16px/1.6 var(--font-body);color:var(--muted)">The shipped bad ending, the four planned endings, and where Day 3 fits.</span>
+            <span style="margin-top:auto;padding-top:8px;font:400 14px var(--font-body);color:var(--muted)">October 16, 2026 · 4 min read</span>
+          </div>
+        </a>
+        <a href="#" style="display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--border);border-radius:var(--radius-lg);background:linear-gradient(155deg,var(--surface-raised),#0d0c13);box-shadow:var(--card-rest)">
+          <div style="position:relative;aspect-ratio:16/10;background:radial-gradient(circle at 20% 20%,rgba(154,103,255,.18),transparent 48%),var(--surface-inset);display:grid;place-items:center">
+            <span class="cover-glyph" aria-hidden="true">✪</span>
+          </div>
+          <div style="padding:20px;display:flex;flex-direction:column;gap:10px;flex:1">
+            <div style="display:flex;gap:7px;flex-wrap:wrap"><span class="tag">Browser</span><span class="tag">Download</span></div>
+            <span style="font:750 19px/1.3 var(--font-ui);color:var(--ink)">Browser Version or Download? Which Way to Play</span>
+            <span style="font:400 16px/1.6 var(--font-body);color:var(--muted)">A practical comparison of every way to play — including how saving behaves differently.</span>
+            <span style="margin-top:auto;padding-top:8px;font:400 14px var(--font-body);color:var(--muted)">October 13, 2026 · 5 min read</span>
+          </div>
+        </a>
+        <a href="#" style="display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--border);border-radius:var(--radius-lg);background:linear-gradient(155deg,var(--surface-raised),#0d0c13);box-shadow:var(--card-rest)">
+          <div style="position:relative;aspect-ratio:16/10;background:radial-gradient(circle at 70% 75%,rgba(232,90,145,.16),transparent 48%),var(--surface-inset);display:grid;place-items:center">
+            <span class="cover-glyph" aria-hidden="true">✫</span>
+          </div>
+          <div style="padding:20px;display:flex;flex-direction:column;gap:10px;flex:1">
+            <div style="display:flex;gap:7px;flex-wrap:wrap"><span class="tag">Walkthrough</span></div>
+            <span style="font:750 19px/1.3 var(--font-ui);color:var(--ink)">The Freak Circus Day 1 Walkthrough: A Careful First Playthrough</span>
+            <span style="font:400 16px/1.6 var(--font-body);color:var(--muted)">Everything worth doing before the night ends — with the choices that matter marked.</span>
+            <span style="margin-top:auto;padding-top:8px;font:400 14px var(--font-body);color:var(--muted)">October 9, 2026 · 8 min read</span>
+          </div>
+        </a>
+        <a href="#" style="display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--border);border-radius:var(--radius-lg);background:linear-gradient(155deg,var(--surface-raised),#0d0c13);box-shadow:var(--card-rest)">
+          <div style="position:relative;aspect-ratio:16/10;background:radial-gradient(circle at 50% 0,rgba(154,103,255,.22),transparent 52%),var(--surface-inset);display:grid;place-items:center">
+            <span class="cover-glyph" aria-hidden="true">✰</span>
+          </div>
+          <div style="padding:20px;display:flex;flex-direction:column;gap:10px;flex:1">
+            <div style="display:flex;gap:7px;flex-wrap:wrap"><span class="tag">Current build</span></div>
+            <span style="font:750 19px/1.3 var(--font-ui);color:var(--ink)">What's in the Version 0.2 Prototype</span>
+            <span style="font:400 16px/1.6 var(--font-body);color:var(--muted)">The playable scope of the current build, and what the developer has confirmed for Day 3.</span>
+            <span style="margin-top:auto;padding-top:8px;font:400 14px var(--font-body);color:var(--muted)">October 2, 2026 · 6 min read</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1700}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

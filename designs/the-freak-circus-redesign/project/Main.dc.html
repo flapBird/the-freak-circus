@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Freak Circus — Home</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/tfc/tokens.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Courier+Prime&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body)}
+a{color:inherit;text-decoration:none}
+.site{background:var(--bg) radial-gradient(circle at 15% -10%, rgba(154,103,255,.12), transparent 34%) fixed}
+.container{width:min(1180px,calc(100% - 48px));margin-inline:auto}
+.kicker{font-family:var(--font-mono);font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:52px;padding:.86rem 1.35rem;border-radius:var(--radius-sm);font:750 15px var(--font-ui);letter-spacing:.01em;cursor:pointer}
+.btn-primary{color:var(--on-accent);background:linear-gradient(110deg,var(--gold),var(--ember))}
+.btn-secondary{color:var(--on-dark-glass);border:1px solid rgba(255,255,255,.28);background:rgba(10,8,14,.62)}
+.text-link{color:var(--gold);font:600 16px var(--font-body)}
+.tag{display:inline-flex;align-items:center;min-height:30px;padding:.35rem .65rem;border:1px solid rgba(154,103,255,.38);border-radius:var(--radius-pill);color:var(--tag-text);background:rgba(154,103,255,.11);font:700 12px var(--font-ui);letter-spacing:.02em}
+.card-label{font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+</style>
+</helmet>
+
+<div class="site" style="width:100%;max-width:1440px;margin-inline:auto">
+
+  <!-- HEADER -->
+  <header style="position:relative;z-index:5;height:64px;display:flex;align-items:center;border-bottom:1px solid var(--border);background:rgba(7,7,12,.85);backdrop-filter:blur(8px)">
+    <div class="container" style="display:flex;align-items:center;gap:32px">
+      <a href="#" style="font-family:var(--font-display);font-size:17px;letter-spacing:.04em;background:linear-gradient(100deg,#fff 8%,#ff9b82 55%,#e85a91);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap">THE FREAK CIRCUS</a>
+      <nav style="display:flex;gap:22px;margin-left:auto;font:750 15px var(--font-ui)">
+        <a href="#" style="color:var(--ink)">Home</a>
+        <a href="#" style="color:var(--muted)">Characters</a>
+        <a href="#" style="color:var(--muted)">Wiki</a>
+        <a href="#" style="color:var(--muted)">Day 3</a>
+        <a href="#" style="color:var(--muted)">Fan Art</a>
+        <a href="#" style="color:var(--muted)">Community</a>
+        <a href="#" style="color:var(--muted)">Blog</a>
+        <a href="#" style="color:var(--muted)">Download</a>
+      </nav>
+      <button style="min-height:40px;padding:0 14px;border-radius:var(--radius-pill);border:1px solid var(--border);background:var(--surface);color:var(--ink);font:400 13px var(--font-mono);letter-spacing:.08em;cursor:pointer">EN ▾</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section style="position:relative;overflow:hidden;height:640px">
+    <img src="/_blob/0b22d8b6bbfce4dec2febd7eec4c1e4b" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%">
+    <div style="position:absolute;inset:0;background:linear-gradient(90deg,#07070c 8%,rgba(7,7,12,.84) 46%,rgba(7,7,12,.35) 100%),linear-gradient(0deg,#07070c 0%,transparent 32%)"></div>
+    <div class="container" style="position:relative;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;height:100%;align-items:center">
+      <div style="max-width:720px">
+        <p class="kicker" style="margin:0 0 18px">An unofficial fan field guide</p>
+        <h1 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:108px;line-height:.9;letter-spacing:-.06em;background:linear-gradient(100deg,#fff 8%,#ff8b76 48%,#e85a91 78%);-webkit-background-clip:text;background-clip:text;color:transparent">THE FREAK<br>CIRCUS</h1>
+        <p style="margin:26px 0 0;max-width:640px;font:700 22px/1.4 var(--font-ui);color:var(--on-dark-glass)">Where romance and horror collapse into one. <a href="#" style="color:var(--gold)">Pierrot</a>'s devotion curdles into obsession — <a href="#" style="color:var(--gold)">Harlequin</a>'s charm hides danger.</p>
+        <div style="display:flex;gap:16px;margin-top:36px">
+          <a class="btn btn-primary" href="#">Play here now ↓</a>
+          <a class="btn btn-secondary" href="#">Discover the Story &amp; Cast</a>
+        </div>
+      </div>
+      <!-- Sponsored rail: ads live in a labeled glass container, never raw on the page -->
+      <aside style="display:grid;gap:16px">
+        <div style="border:1px solid var(--border);border-radius:var(--radius-lg);background:rgba(17,17,27,.62);backdrop-filter:blur(6px);padding:14px">
+          <p class="kicker" style="margin:0 0 10px;font-size:11px;color:var(--muted)">Sponsored</p>
+          <div style="aspect-ratio:300/250;border:1px dashed var(--border-strong);border-radius:var(--radius-md);display:grid;place-items:center;color:var(--muted);font:400 12px var(--font-mono);letter-spacing:.08em">[AD SLOT 300×250]</div>
+        </div>
+        <div style="border:1px solid var(--border);border-radius:var(--radius-lg);background:rgba(17,17,27,.62);backdrop-filter:blur(6px);padding:14px">
+          <p class="kicker" style="margin:0 0 10px;font-size:11px;color:var(--muted)">Sponsored</p>
+          <div style="aspect-ratio:300/400;border:1px dashed var(--border-strong);border-radius:var(--radius-md);display:grid;place-items:center;color:var(--muted);font:400 12px var(--font-mono);letter-spacing:.08em">[AD SLOT 300×400]</div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- PLAY -->
+  <section style="border-bottom:1px solid var(--border);background:radial-gradient(circle at 50% 0,rgba(154,103,255,.13),transparent 46%),#09080e;padding:96px 0">
+    <div class="container" style="text-align:center">
+      <p class="kicker" style="margin:0 0 14px">Browser build · itch.io</p>
+      <h2 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:64px;line-height:1.05;color:var(--ink)">PLAY THE FREAK CIRCUS <span style="color:var(--gold)">NOW</span></h2>
+      <div style="max-width:880px;margin:44px auto 0;position:relative;aspect-ratio:16/9;border:1px solid var(--border);border-radius:var(--radius-xl);background:var(--surface-inset);display:grid;place-items:center">
+        <div style="display:grid;place-items:center;gap:14px">
+          <span style="width:84px;height:84px;border-radius:999px;background:linear-gradient(110deg,var(--gold),var(--ember));display:grid;place-items:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="var(--on-accent)" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+          <span style="font:750 15px var(--font-ui);color:var(--ink)">Load the hosted HTML5 build</span>
+          <span style="font:400 13px var(--font-body);color:var(--muted)">Loads only after you press play · saves in browser storage</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARACTERS -->
+  <section style="padding:96px 0;border-bottom:1px solid var(--border)">
+    <div class="container">
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:24px">
+        <div>
+          <p class="kicker" style="margin:0 0 12px">The cast</p>
+          <h2 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:44px;line-height:1.08;color:var(--gold)">Meet the Characters</h2>
+        </div>
+        <a class="text-link" href="#">Character overview →</a>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:44px">
+        <a href="#" style="display:flex;flex-direction:column;border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;background:var(--surface);transition:transform .22s">
+          <img src="/_blob/b593eb64cd82f9fa3757c270b2aa2b96" alt="Pierrot" style="width:100%;aspect-ratio:4/5;object-fit:cover;display:block">
+          <div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1">
+            <span class="card-label">The silent obsession</span>
+            <span style="font-family:var(--font-display);font-size:21px;color:var(--ink)">PIERROT</span>
+            <span style="font:400 15px/1.6 var(--font-body);color:var(--muted)">A sorrowful clown concealing profound emotions beneath a painted grin.</span>
+            <span class="text-link" style="margin-top:auto;font-size:15px">Read character story →</span>
+          </div>
+        </a>
+        <a href="#" style="display:flex;flex-direction:column;border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;background:var(--surface)">
+          <img src="/_blob/83b9f5fee34da93e7119f186a016f56f" alt="Harlequin" style="width:100%;aspect-ratio:4/5;object-fit:cover;display:block">
+          <div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1">
+            <span class="card-label">The charming rival</span>
+            <span style="font-family:var(--font-display);font-size:21px;color:var(--ink)">HARLEQUIN</span>
+            <span style="font:400 15px/1.6 var(--font-body);color:var(--muted)">A playful trickster whose lighthearted exterior conceals a far more intricate soul.</span>
+            <span class="text-link" style="margin-top:auto;font-size:15px">Read character story →</span>
+          </div>
+        </a>
+        <a href="#" style="display:flex;flex-direction:column;border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;background:var(--surface)">
+          <img src="/_blob/ad67392aa188841ca4f4f249ab1c85ab" alt="Jester" style="width:100%;aspect-ratio:4/5;object-fit:cover;display:block">
+          <div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1">
+            <span class="card-label">The unreadable wildcard</span>
+            <span style="font-family:var(--font-display);font-size:21px;color:var(--ink)">JESTER</span>
+            <span style="font:400 15px/1.6 var(--font-body);color:var(--muted)">The circus's storyteller and silent witness, unraveling Columbina's tragic legend.</span>
+            <span class="text-link" style="margin-top:auto;font-size:15px">Read character story →</span>
+          </div>
+        </a>
+        <a href="#" style="display:flex;flex-direction:column;border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;background:var(--surface)">
+          <img src="/_blob/32d50f0bd933f11075974fd4c9a05a6c" alt="Doctor" style="width:100%;aspect-ratio:4/5;object-fit:cover;display:block">
+          <div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1">
+            <span class="card-label">The clinical presence</span>
+            <span style="font-family:var(--font-display);font-size:21px;color:var(--ink)">DOCTOR</span>
+            <span style="font:400 15px/1.6 var(--font-body);color:var(--muted)">A plague doctor performing sinister experiments within the Cyan Tent.</span>
+            <span class="text-link" style="margin-top:auto;font-size:15px">Read character story →</span>
+          </div>
+        </a>
+        <a href="#" style="display:flex;flex-direction:column;border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;background:var(--surface)">
+          <img src="/_blob/4c6809cfe8b4729caaee5d47078bf66e" alt="Ticket Taker" style="width:100%;aspect-ratio:4/5;object-fit:cover;display:block">
+          <div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1">
+            <span class="card-label">The keeper of the threshold</span>
+            <span style="font-family:var(--font-display);font-size:21px;color:var(--ink)">TICKET TAKER</span>
+            <span style="font:400 15px/1.6 var(--font-body);color:var(--muted)">A manipulator of reality who presides over the Tent of Mirrors.</span>
+            <span class="text-link" style="margin-top:auto;font-size:15px">Read character story →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT GAME -->
+  <section style="padding:96px 0;border-bottom:1px solid var(--border)">
+    <div class="container" style="display:grid;grid-template-columns:1.2fr .9fr;gap:48px;align-items:center">
+      <div>
+        <p class="kicker" style="margin:0 0 12px">The game</p>
+        <h2 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:44px;line-height:1.08;color:var(--ink)">A world where love may be as dangerous as it is real</h2>
+        <p style="margin:20px 0 0;font:400 18px/1.8 var(--font-body);color:var(--ink-soft)">The Freak Circus is a psychological-horror visual novel by Garula. You play a café-worker pulled into a circus of obsession, rivalry and manipulation — where every choice pulls you deeper.</p>
+        <p style="margin:16px 0 0;font:400 18px/1.8 var(--font-body);color:var(--muted)">Version 0.2 is a prototype: one playable bad ending, four planned routes, and a Day 3 update in development. This site keeps released facts separate from rumors.</p>
+        <div style="display:flex;gap:16px;margin-top:32px">
+          <a class="btn btn-secondary" href="#">Read the Day 3 status</a>
+          <a class="text-link" href="#" style="align-self:center">What's in the prototype →</a>
+        </div>
+      </div>
+      <div style="position:relative;aspect-ratio:4/3;border:1px solid var(--border);border-radius:var(--radius-xl);background:radial-gradient(circle at 24% 18%,rgba(154,103,255,.16),transparent 46%),radial-gradient(circle at 82% 88%,rgba(139,26,26,.28),transparent 52%),var(--surface-inset);display:grid;place-items:center">
+        <span aria-hidden="true" style="font-family:var(--font-display);font-size:96px;color:var(--gold-deep);opacity:.8">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO START -->
+  <section style="padding:96px 0;border-bottom:1px solid var(--border);background:rgba(255,255,255,.015)">
+    <div class="container">
+      <p class="kicker" style="margin:0 0 12px">Three ways in</p>
+      <h2 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:44px;color:var(--gold)">Start where you like</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px">
+        <div style="border:1px solid var(--border);border-radius:var(--radius-lg);background:linear-gradient(145deg,rgba(154,103,255,.08),rgba(255,255,255,.018));padding:28px;display:flex;flex-direction:column;gap:12px">
+          <span class="kicker" style="font-size:12px">01</span>
+          <span style="font:750 19px var(--font-ui);color:var(--ink)">Play the browser build</span>
+          <span style="font:400 16px/1.7 var(--font-body);color:var(--muted)">No download. Runs from the itch.io page; saves stay in your browser's storage.</span>
+          <a class="text-link" href="#" style="margin-top:auto">Open the player →</a>
+        </div>
+        <div style="border:1px solid var(--border);border-radius:var(--radius-lg);background:linear-gradient(145deg,rgba(154,103,255,.08),rgba(255,255,255,.018));padding:28px;display:flex;flex-direction:column;gap:12px">
+          <span class="kicker" style="font-size:12px">02</span>
+          <span style="font:750 19px var(--font-ui);color:var(--ink)">Download a package</span>
+          <span style="font:400 16px/1.7 var(--font-body);color:var(--muted)">Windows, macOS, Linux and Android builds from the creator's official itch.io page.</span>
+          <a class="text-link" href="#" style="margin-top:auto">See the download guide →</a>
+        </div>
+        <div style="border:1px solid var(--border);border-radius:var(--radius-lg);background:linear-gradient(145deg,rgba(154,103,255,.08),rgba(255,255,255,.018));padding:28px;display:flex;flex-direction:column;gap:12px">
+          <span class="kicker" style="font-size:12px">03</span>
+          <span style="font:750 19px var(--font-ui);color:var(--ink)">Learn the circus first</span>
+          <span style="font:400 16px/1.7 var(--font-body);color:var(--muted)">Character profiles, the endings map and the save guide — read before your first run.</span>
+          <a class="text-link" href="#" style="margin-top:auto">Meet the cast →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section style="padding:96px 0;border-bottom:1px solid var(--border)">
+    <div class="container">
+      <p class="kicker" style="margin:0 0 12px">Community voices</p>
+      <h2 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:44px;color:var(--ink)">From the tent line</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px">
+        <figure style="margin:0;display:flex;flex-direction:column;gap:14px;padding:24px;border:1px solid var(--border);border-radius:var(--radius-lg);background:radial-gradient(circle at 100% 0,rgba(154,103,255,.08),transparent 42%),rgba(5,4,8,.62)">
+          <div style="display:flex;align-items:center;gap:12px">
+            <span aria-hidden="true" style="width:44px;height:44px;border-radius:999px;display:grid;place-items:center;background:linear-gradient(135deg,var(--violet),var(--rose));font:700 17px var(--font-ui);color:#fff">B</span>
+            <div><div style="font:750 14px var(--font-ui);color:var(--ink)">@quietstarling</div><div class="card-label" style="font-size:11px">August 14, 2026</div></div>
+          </div>
+          <blockquote style="margin:0;font:400 17px/1.7 var(--font-body);color:var(--ink-soft)">“I came from Instagram and am absolutely obsessed. This game deserves much more recognition, and I'm incredibly excited for the next update.”</blockquote>
+        </figure>
+        <figure style="margin:0;display:flex;flex-direction:column;gap:14px;padding:24px;border:1px solid var(--border);border-radius:var(--radius-lg);background:radial-gradient(circle at 100% 0,rgba(154,103,255,.08),transparent 42%),rgba(5,4,8,.62)">
+          <div style="display:flex;align-items:center;gap:12px">
+            <span aria-hidden="true" style="width:44px;height:44px;border-radius:999px;display:grid;place-items:center;background:linear-gradient(135deg,var(--violet),var(--rose));font:700 17px var(--font-ui);color:#fff">R</span>
+            <div><div style="font:750 14px var(--font-ui);color:var(--ink)">@ringmaster_r</div><div class="card-label" style="font-size:11px">August 14, 2026</div></div>
+          </div>
+          <blockquote style="margin:0;font:400 17px/1.7 var(--font-body);color:var(--ink-soft)">“I can't wait for the update! Great game, I can tell a lot of love was put into it.”</blockquote>
+        </figure>
+        <figure style="margin:0;display:flex;flex-direction:column;gap:14px;padding:24px;border:1px solid var(--border);border-radius:var(--radius-lg);background:radial-gradient(circle at 100% 0,rgba(154,103,255,.08),transparent 42%),rgba(5,4,8,.62)">
+          <div style="display:flex;align-items:center;gap:12px">
+            <span aria-hidden="true" style="width:44px;height:44px;border-radius:999px;display:grid;place-items:center;background:linear-gradient(135deg,var(--violet),var(--rose));font:700 17px var(--font-ui);color:#fff">T</span>
+            <div><div style="font:750 14px var(--font-ui);color:var(--ink)">@tentwatcher</div><div class="card-label" style="font-size:11px">August 14, 2026</div></div>
+          </div>
+          <blockquote style="margin:0;font:400 17px/1.7 var(--font-body);color:var(--ink-soft)">“This game is definitely worth trying and pretty interesting.”</blockquote>
+        </figure>
+      </div>
+      <div style="margin-top:32px"><a class="text-link" href="#">Read the community feed →</a></div>
+    </div>
+  </section>
+
+  <!-- LATEST GUIDES -->
+  <section style="padding:96px 0;border-bottom:1px solid var(--border);background:rgba(255,255,255,.015)">
+    <div class="container">
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:24px">
+        <div>
+          <p class="kicker" style="margin:0 0 12px">Latest guides</p>
+          <h2 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:44px;color:var(--gold)">Guides &amp; Articles</h2>
+        </div>
+        <a class="text-link" href="#">All articles →</a>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px">
+        <a href="#" style="display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--border);border-radius:var(--radius-lg);background:linear-gradient(155deg,var(--surface-raised),#0d0c13);box-shadow:var(--card-rest)">
+          <div style="position:relative;aspect-ratio:16/10;background:radial-gradient(circle at 24% 18%,rgba(154,103,255,.16),transparent 46%),radial-gradient(circle at 82% 88%,rgba(139,26,26,.28),transparent 52%),var(--surface-inset);display:grid;place-items:center">
+            <span aria-hidden="true" style="font-family:var(--font-display);font-size:64px;color:var(--gold-deep);opacity:.8">✦</span>
+          </div>
+          <div style="padding:20px;display:flex;flex-direction:column;gap:10px;flex:1">
+            <div style="display:flex;gap:7px;flex-wrap:wrap"><span class="tag">Fact check</span><span class="tag">Guides</span></div>
+            <span style="font:750 19px/1.3 var(--font-ui);color:var(--ink)">How to Read Fan Guides Without Getting Misinformation</span>
+            <span style="font:400 16px/1.6 var(--font-body);color:var(--muted)">Sort any guide's claims into implemented, planned and unverified — and spot the most common errors.</span>
+            <span style="margin-top:auto;padding-top:8px;font:400 14px var(--font-body);color:var(--muted)">October 19, 2026 · 6 min read</span>
+          </div>
+        </a>
+        <a href="#" style="display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--border);border-radius:var(--radius-lg);background:linear-gradient(155deg,var(--surface-raised),#0d0c13);box-shadow:var(--card-rest)">
+          <div style="position:relative;aspect-ratio:16/10;background:radial-gradient(circle at 78% 22%,rgba(232,90,145,.14),transparent 46%),radial-gradient(circle at 12% 88%,rgba(74,25,66,.5),transparent 52%),var(--surface-inset);display:grid;place-items:center">
+            <span aria-hidden="true" style="font-family:var(--font-display);font-size:64px;color:var(--gold-deep);opacity:.8">✧</span>
+          </div>
+          <div style="padding:20px;display:flex;flex-direction:column;gap:10px;flex:1">
+            <div style="display:flex;gap:7px;flex-wrap:wrap"><span class="tag">Endings</span><span class="tag">Version 0.2</span></div>
+            <span style="font:750 19px/1.3 var(--font-ui);color:var(--ink)">Why The Freak Circus Only Has One Ending Right Now</span>
+            <span style="font:400 16px/1.6 var(--font-body);color:var(--muted)">The shipped bad ending, the four planned endings, and where Day 3 fits.</span>
+            <span style="margin-top:auto;padding-top:8px;font:400 14px var(--font-body);color:var(--muted)">October 16, 2026 · 4 min read</span>
+          </div>
+        </a>
+        <a href="#" style="display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--border);border-radius:var(--radius-lg);background:linear-gradient(155deg,var(--surface-raised),#0d0c13);box-shadow:var(--card-rest)">
+          <div style="position:relative;aspect-ratio:16/10;background:radial-gradient(circle at 30% 80%,rgba(154,103,255,.2),transparent 46%),radial-gradient(circle at 85% 15%,rgba(139,26,26,.24),transparent 52%),var(--surface-inset);display:grid;place-items:center">
+            <span aria-hidden="true" style="font-family:var(--font-display);font-size:64px;color:var(--gold-deep);opacity:.8">✩</span>
+          </div>
+          <div style="padding:20px;display:flex;flex-direction:column;gap:10px;flex:1">
+            <div style="display:flex;gap:7px;flex-wrap:wrap"><span class="tag">Browser</span><span class="tag">Download</span><span class="tag">Setup</span></div>
+            <span style="font:750 19px/1.3 var(--font-ui);color:var(--ink)">Browser Version or Download? Which Way to Play</span>
+            <span style="font:400 16px/1.6 var(--font-body);color:var(--muted)">A practical comparison of every way to play — including how saving behaves differently.</span>
+            <span style="margin-top:auto;padding-top:8px;font:400 14px var(--font-body);color:var(--muted)">October 13, 2026 · 5 min read</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="padding:64px 0 40px">
+    <div class="container" style="display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:48px">
+      <div>
+        <a href="#" style="font-family:var(--font-display);font-size:20px;letter-spacing:.04em;background:linear-gradient(100deg,#fff 8%,#ff9b82 55%,#e85a91);-webkit-background-clip:text;background-clip:text;color:transparent">THE FREAK CIRCUS</a>
+        <p style="margin:14px 0 0;max-width:420px;font:400 16px/1.7 var(--font-body);color:var(--muted)">Discover a disturbing circus world shaped by obsession, manipulation, and rivalry — an independent fan resource.</p>
+        <div style="display:flex;gap:12px;margin-top:20px">
+          <a href="#" aria-label="X (Twitter)" style="width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--border);border-radius:var(--radius-md);background:var(--surface)"><svg width="16" height="16" viewBox="0 0 24 24" fill="var(--ink)" aria-hidden="true"><path d="M18.9 1.2h3.7l-8.2 9.3L24 22.8h-7.6l-5.9-7.7-6.8 7.7H0l8.7-10L-.4 1.2H7.4l5.3 7 6.2-7zm-1.3 19.5h2L6.3 3.3H4.1l13.5 17.4z"/></svg></a>
+          <a href="#" aria-label="Facebook" style="width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--border);border-radius:var(--radius-md);background:var(--surface)"><svg width="16" height="16" viewBox="0 0 24 24" fill="var(--ink)" aria-hidden="true"><path d="M13.5 22v-9h3l.5-3.5h-3.5V7.2c0-1 .3-1.7 1.8-1.7H17V2.1C16.6 2.1 15.5 2 14.3 2c-2.7 0-4.5 1.6-4.5 4.7v2.8H7V13h2.8v9h3.7z"/></svg></a>
+        </div>
+      </div>
+      <nav style="display:grid;gap:12px;align-content:start;font:400 16px var(--font-body)">
+        <span class="card-label" style="margin-bottom:4px">Explore the site</span>
+        <a href="#" style="color:var(--ink-soft)">Home</a><a href="#" style="color:var(--ink-soft)">Characters</a><a href="#" style="color:var(--ink-soft)">Wiki</a><a href="#" style="color:var(--ink-soft)">Day 3</a><a href="#" style="color:var(--ink-soft)">Fan Art</a>
+      </nav>
+      <nav style="display:grid;gap:12px;align-content:start;font:400 16px var(--font-body)">
+        <span class="card-label" style="margin-bottom:4px">Site information</span>
+        <a href="#" style="color:var(--ink-soft)">About</a><a href="#" style="color:var(--ink-soft)">Contact</a><a href="#" style="color:var(--ink-soft)">Privacy Policy</a><a href="#" style="color:var(--ink-soft)">Terms of Use</a>
+      </nav>
+    </div>
+    <div class="container" style="margin-top:40px;padding-top:24px;border-top:1px solid var(--border);text-align:center;font:400 13.5px var(--font-body);color:var(--muted)">
+      © 2026 thefreakcircus.help — an unofficial fan-made website. No game files are hosted here; all trademarks belong to their owners.
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4160}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

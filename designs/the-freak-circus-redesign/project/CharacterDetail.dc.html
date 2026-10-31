@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Freak Circus — Pierrot</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/tfc/tokens.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Courier+Prime&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body)}
+a{color:inherit;text-decoration:none}
+.container{width:min(1180px,calc(100% - 48px));margin-inline:auto}
+.kicker{font-family:var(--font-mono);font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.text-link{color:var(--gold);font:600 16px var(--font-body)}
+.card-label{font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.prose p{margin:0 0 18px;font:400 18px/1.8 var(--font-body);color:var(--ink-soft)}
+.prose h2{margin:34px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--border);font:600 21px/1.3 var(--font-body);color:var(--gold)}
+.spec-row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--border)}
+</style>
+</helmet>
+
+<div style="width:100%;max-width:1440px;margin-inline:auto;background:var(--bg) radial-gradient(circle at 15% -10%,rgba(154,103,255,.12),transparent 34%)">
+
+  <!-- HEADER -->
+  <header style="height:64px;display:flex;align-items:center;border-bottom:1px solid var(--border);background:rgba(7,7,12,.85)">
+    <div class="container" style="display:flex;align-items:center;gap:32px">
+      <a href="#" style="font-family:var(--font-display);font-size:17px;letter-spacing:.04em;background:linear-gradient(100deg,#fff 8%,#ff9b82 55%,#e85a91);-webkit-background-clip:text;background-clip:text;color:transparent">THE FREAK CIRCUS</a>
+      <nav style="display:flex;gap:22px;margin-left:auto;font:750 15px var(--font-ui)">
+        <a href="#" style="color:var(--muted)">Home</a>
+        <a href="#" style="color:var(--ink);border-bottom:2px solid var(--gold);padding-bottom:2px">Characters</a>
+        <a href="#" style="color:var(--muted)">Wiki</a>
+        <a href="#" style="color:var(--muted)">Day 3</a>
+        <a href="#" style="color:var(--muted)">Fan Art</a>
+        <a href="#" style="color:var(--muted)">Community</a>
+        <a href="#" style="color:var(--muted)">Blog</a>
+        <a href="#" style="color:var(--muted)">Download</a>
+      </nav>
+      <button style="min-height:40px;padding:0 14px;border-radius:var(--radius-pill);border:1px solid var(--border);background:var(--surface);color:var(--ink);font:400 13px var(--font-mono);cursor:pointer">EN ▾</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <header style="padding:56px 0 48px;border-bottom:1px solid var(--border);text-align:center;background:radial-gradient(circle at 80% 0,rgba(154,103,255,.18),transparent 32%),var(--surface-hero)">
+    <div class="container">
+      <p class="kicker" style="margin:0 0 12px">The silent obsession</p>
+      <h1 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:56px;color:var(--ink)">PIERROT</h1>
+      <p style="max-width:760px;margin:16px auto 0;font:400 20px/1.6 var(--font-body);color:var(--muted)">The character the whole game is built around — described with a single word: silent. Here, silence is a characterisation, not a missing voice.</p>
+      <div style="display:flex;gap:16px;justify-content:center;margin-top:28px">
+        <a href="#" class="btn-back" style="display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border:1px solid rgba(255,255,255,.28);border-radius:var(--radius-sm);background:rgba(10,8,14,.62);color:var(--on-dark-glass);font:750 15px var(--font-ui)">← Back to all characters</a>
+        <a href="#" style="display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border-radius:var(--radius-sm);background:linear-gradient(110deg,var(--gold),var(--ember));color:var(--on-accent);font:750 15px var(--font-ui)">Enter the story</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- BODY -->
+  <div class="container" style="display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;padding:64px 0 80px;align-items:start">
+
+    <article class="prose">
+      <div style="display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:start;margin-bottom:34px">
+        <img src="/_blob/b593eb64cd82f9fa3757c270b2aa2b96" alt="Pierrot artwork" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius-lg);border:1px solid var(--border);display:block">
+        <div style="border:1px solid var(--border);border-radius:var(--radius-lg);background:radial-gradient(circle at 24% 18%,rgba(154,103,255,.14),transparent 46%),radial-gradient(circle at 82% 88%,rgba(139,26,26,.24),transparent 52%),var(--surface-inset);padding:26px 28px;align-self:stretch">
+          <span class="kicker" style="display:block;margin-bottom:10px">Quick answer</span>
+          <p style="margin:0;font:400 17px/1.7 var(--font-body);color:var(--ink)">Pierrot is 198 cm tall — the second tallest of the five introduced characters. In the developer's published age order he sits third of five. His route is planned and in development, and it is one of only two romance routes the developer has named.</p>
+        </div>
+      </div>
+
+      <h2>Who Pierrot is</h2>
+      <p>The official synopsis sets the situation plainly: you work at a café; fate leads you to cross paths with Pierrot, the circus's sorrowful clown. What follows is a slow escalation — gifts, appearances, and a devotion that never announces itself as danger.</p>
+      <p>He rarely speaks, and the game treats that silence as a presence rather than an absence. Every gesture carries weight precisely because nothing else competes with it.</p>
+
+      <h2>His role in version 0.2</h2>
+      <p>The prototype ships one playable ending — a bad ending — and Pierrot is central to it. The four planned endings and his named romance route remain in development, which is why this profile separates what is implemented from what is planned.</p>
+
+      <h2>What we do not know yet</h2>
+      <p>His exact height comparisons beyond the published chart, his full route content, and the shape of the shared endings are all unconfirmed. The wiki tracks every developer statement against the current build.</p>
+
+      <div style="display:flex;gap:16px;align-items:center;margin-top:36px;padding-top:24px;border-top:1px solid var(--border)">
+        <a class="text-link" href="#">See the heights chart →</a>
+        <a class="text-link" href="#">Read the endings map →</a>
+      </div>
+    </article>
+
+    <!-- SIDEBAR -->
+    <aside style="position:sticky;top:24px;display:grid;gap:24px">
+      <div style="border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--surface);padding:24px">
+        <h2 class="card-label" style="margin:0 0 14px;color:var(--ink)">Character record</h2>
+        <div class="spec-row"><span class="card-label">Height</span><span style="font:400 17px var(--font-body);color:var(--ink)">198 cm</span></div>
+        <div class="spec-row"><span class="card-label">Age order</span><span style="font:400 17px var(--font-body);color:var(--ink)">Third of five</span></div>
+        <div class="spec-row"><span class="card-label">Role</span><span style="font:400 17px var(--font-body);color:var(--ink)">Romance lead</span></div>
+        <div class="spec-row" style="border-bottom:none"><span class="card-label">Route</span><span style="font:400 17px var(--font-body);color:var(--ink)">In development</span></div>
+      </div>
+      <div style="border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--surface);padding:24px">
+        <h2 style="margin:0 0 14px;font-family:var(--font-display);font-weight:400;font-size:22px;color:var(--gold)">Continue reading</h2>
+        <div style="display:grid;gap:14px">
+          <a href="#" style="display:grid;gap:4px">
+            <span style="font:400 16px/1.5 var(--font-body);color:var(--ink)">Harlequin: the charming rival</span>
+            <span class="card-label" style="font-size:11px">Character profile →</span>
+          </a>
+          <a href="#" style="display:grid;gap:4px;padding-top:14px;border-top:1px solid var(--border)">
+            <span style="font:400 16px/1.5 var(--font-body);color:var(--ink)">Why the circus has one ending right now</span>
+            <span class="card-label" style="font-size:11px">4 min read →</span>
+          </a>
+          <a href="#" style="display:grid;gap:4px;padding-top:14px;border-top:1px solid var(--border)">
+            <span style="font:400 16px/1.5 var(--font-body);color:var(--ink)">Save strategy for the prototype</span>
+            <span class="card-label" style="font-size:11px">Saving guide →</span>
+          </a>
+        </div>
+      </div>
+      <div style="border:1px solid var(--border);border-radius:var(--radius-lg);background:rgba(17,17,27,.62);padding:14px">
+        <p class="kicker" style="margin:0 0 10px;font-size:11px;color:var(--muted)">Sponsored</p>
+        <div style="aspect-ratio:300/250;border:1px dashed var(--border-strong);border-radius:var(--radius-md);display:grid;place-items:center;color:var(--muted);font:400 12px var(--font-mono);letter-spacing:.08em">[AD SLOT 300×250]</div>
+      </div>
+    </aside>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2100}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

@@ -450,18 +450,9 @@
   "charIndex": {
     "p0": "Karakter The Freak Circus: Pierrot, Harlequin & Lainnya",
     "p1": "Temui Pierrot, Harlequin, Jester, Doctor, dan Ticket Taker, lalu jelajahi kepribadian, rahasia, cerita, dan hubungan mereka di The Freak Circus.",
-    "p2": [
-      "每个角色都藏着秘密",
-      "Kenali jiwa-jiwa terpelintir The Freak Circus — tempat setiap karakter menyimpan rahasia, dan setiap pilihan menarik Anda lebih dalam ke dalam obsesi."
-    ],
-    "p3": [
-      "Cerita saat ini mengonfirmasi",
-      "Cerita saat ini mengonfirmasi Pierrot dan Harlequin sebagai rival di sekitar sang protagonist. Sisa karakter sirkus turut hadir, tetapi koneksi pasti mereka masih menjadi bagian dari cerita yang belum sepenuhnya terkuak."
-    ],
-    "p4": [
-      "SISA ANGGOTA SIRKUS",
-      "SISA ANGGOTA SIRKUS · KONEKSI PASTI BELUM SEPENUHNYA TERUNGKAP"
-    ]
+    "p2": "Kenali jiwa-jiwa terpelintir The Freak Circus — tempat setiap karakter menyimpan rahasia, dan setiap pilihan menarik Anda lebih dalam ke dalam obsesi.",
+    "p3": "Cerita saat ini mengonfirmasi Pierrot dan Harlequin sebagai rival di sekitar sang protagonist. Sisa karakter sirkus turut hadir, tetapi koneksi pasti mereka masih menjadi bagian dari cerita yang belum sepenuhnya terkuak.",
+    "p4": "SISA ANGGOTA SIRKUS · KONEKSI PASTI BELUM SEPENUHNYA TERUNGKAP"
   },
   "contact": {
     "p0": "Kontak The Freak Circus & Koreksi Konten",

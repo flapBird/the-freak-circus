@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Freak Circus — Article</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/tfc/tokens.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Courier+Prime&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body)}
+a{color:inherit;text-decoration:none}
+.container{width:min(1180px,calc(100% - 48px));margin-inline:auto}
+.kicker{font-family:var(--font-mono);font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.text-link{color:var(--gold);font:600 16px var(--font-body)}
+.card-label{font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.tag{display:inline-flex;align-items:center;min-height:30px;padding:.35rem .65rem;border:1px solid rgba(154,103,255,.38);border-radius:var(--radius-pill);color:var(--tag-text);background:rgba(154,103,255,.11);font:700 12px var(--font-ui);letter-spacing:.02em}
+.prose p{margin:0 0 20px;font:400 18px/1.8 var(--font-body);color:var(--ink-soft)}
+.prose h2{margin:38px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--border);font:600 21px/1.3 var(--font-body);color:var(--gold)}
+.prose blockquote{margin:26px 0;padding:20px 24px;border-left:none;border:1px solid var(--border);border-radius:var(--radius-md);background:rgba(255,255,255,.02)}
+.crumb{font:400 14px var(--font-body);color:var(--muted)}
+.spec-row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--border)}
+</style>
+</helmet>
+
+<div style="width:100%;max-width:1440px;margin-inline:auto;background:var(--bg) radial-gradient(circle at 15% -10%,rgba(154,103,255,.12),transparent 34%)">
+
+  <!-- HEADER -->
+  <header style="height:64px;display:flex;align-items:center;border-bottom:1px solid var(--border);background:rgba(7,7,12,.85)">
+    <div class="container" style="display:flex;align-items:center;gap:32px">
+      <a href="#" style="font-family:var(--font-display);font-size:17px;letter-spacing:.04em;background:linear-gradient(100deg,#fff 8%,#ff9b82 55%,#e85a91);-webkit-background-clip:text;background-clip:text;color:transparent">THE FREAK CIRCUS</a>
+      <nav style="display:flex;gap:22px;margin-left:auto;font:750 15px var(--font-ui)">
+        <a href="#" style="color:var(--muted)">Home</a>
+        <a href="#" style="color:var(--muted)">Characters</a>
+        <a href="#" style="color:var(--muted)">Wiki</a>
+        <a href="#" style="color:var(--muted)">Day 3</a>
+        <a href="#" style="color:var(--muted)">Fan Art</a>
+        <a href="#" style="color:var(--muted)">Community</a>
+        <a href="#" style="color:var(--ink);border-bottom:2px solid var(--gold);padding-bottom:2px">Blog</a>
+        <a href="#" style="color:var(--muted)">Download</a>
+      </nav>
+      <button style="min-height:40px;padding:0 14px;border-radius:var(--radius-pill);border:1px solid var(--border);background:var(--surface);color:var(--ink);font:400 13px var(--font-mono);cursor:pointer">EN ▾</button>
+    </div>
+  </header>
+
+  <div class="container" style="display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;padding:32px 0 80px;align-items:start">
+
+    <!-- ARTICLE -->
+    <article>
+      <nav class="crumb" style="margin-bottom:24px" aria-label="Breadcrumb"><a href="#" style="color:var(--gold)">Home</a> / <a href="#" style="color:var(--gold)">Blog</a> / Browser or Download?</nav>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px">
+        <span class="tag">Download</span><span class="tag">Browser</span><span class="tag">Setup</span>
+      </div>
+      <h1 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:42px;line-height:1.15;color:var(--ink)">Browser or Download? Choosing the Right Way to Play</h1>
+      <p style="margin:16px 0 0;font:400 20px/1.6 var(--font-body);color:var(--muted)">Compare the browser build with local Windows, macOS, Linux, and Android downloads, then prepare your save files before switching versions.</p>
+      <p class="card-label" style="margin:18px 0 0">August 14, 2026 · 4 min read · Version 0.2 prototype</p>
+
+      <div style="position:relative;aspect-ratio:16/9;margin:32px 0;border:1px solid var(--border);border-radius:var(--radius-lg);background:radial-gradient(circle at 24% 18%,rgba(154,103,255,.16),transparent 46%),radial-gradient(circle at 82% 88%,rgba(139,26,26,.28),transparent 52%),var(--surface-inset);display:grid;place-items:center">
+        <span aria-hidden="true" style="font-family:var(--font-display);font-size:72px;color:var(--gold-deep);opacity:.8">✦</span>
+      </div>
+
+      <div class="prose" style="max-width:800px">
+        <p>Both ways to play run the same prototype, but they do not behave the same once you close the tab. This guide compares what each option installs, where your saves live, and what to check before you switch.</p>
+
+        <h2>Play online: the browser build</h2>
+        <p>The HTML5 build runs from the creator's itch.io page without any download. Nothing is installed, updates are automatic, and the only requirement is a modern browser. It is the fastest way into the circus.</p>
+        <p>The trade-off is storage: saves live in your browser's site data. Clearing that data — or browsing in private mode — erases them.</p>
+        <blockquote><p style="margin:0;font:italic 400 17px/1.7 var(--font-body);color:var(--ink)">Rule of thumb: if you play in the browser, export a save before clearing site data, and never play in a private window.</p></blockquote>
+
+        <h2>Download: the desktop and Android packages</h2>
+        <p>Separate packages exist for Windows, macOS, Linux, and Android. A local build writes its saves beside the game, so they survive browser cleanup — and the Android build is the only way to play offline on a phone.</p>
+        <p>Download only from the creator's official itch.io page. This site never hosts or repackages game files.</p>
+
+        <h2>Switching without losing saves</h2>
+        <p>Before you move from browser to desktop, finish a run and export the save from the browser build's menu, then import it after the first launch. The saving guide walks through both menus with screenshots.</p>
+        <p><a class="text-link" href="#">Read the save guide →</a></p>
+      </div>
+
+      <!-- RELATED INLINE -->
+      <div style="max-width:800px;margin-top:44px;border-top:1px solid var(--border);padding-top:28px">
+        <h2 style="margin:0 0 16px;font-family:var(--font-display);font-weight:400;font-size:26px;color:var(--gold)">Keep reading</h2>
+        <div style="display:grid;gap:12px">
+          <a href="#" style="display:flex;justify-content:space-between;gap:24px;align-items:baseline;border:1px solid var(--border);border-radius:var(--radius-md);padding:16px 20px;background:var(--surface)">
+            <span style="font:400 17px/1.5 var(--font-body);color:var(--ink)">The Freak Circus Day 2 Walkthrough: Tents, Saves, and the Bad Ending</span>
+            <span class="card-label" style="white-space:nowrap">10 min →</span>
+          </a>
+          <a href="#" style="display:flex;justify-content:space-between;gap:24px;align-items:baseline;border:1px solid var(--border);border-radius:var(--radius-md);padding:16px 20px;background:var(--surface)">
+            <span style="font:400 17px/1.5 var(--font-body);color:var(--ink)">The Freak Circus Day 1 Walkthrough: A Careful First Playthrough</span>
+            <span class="card-label" style="white-space:nowrap">8 min →</span>
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <!-- SIDEBAR -->
+    <aside style="position:sticky;top:24px;display:grid;gap:24px">
+      <div style="border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--surface);padding:24px">
+        <h2 class="card-label" style="margin:0 0 8px;color:var(--ink)">About this article</h2>
+        <div class="spec-row"><span class="card-label">Published</span><span style="font:400 16px var(--font-body);color:var(--ink)">August 14, 2026</span></div>
+        <div class="spec-row"><span class="card-label">Reading time</span><span style="font:400 16px var(--font-body);color:var(--ink)">4 min read</span></div>
+        <div class="spec-row" style="border-bottom:none"><span class="card-label">Scope</span><span style="font:400 16px var(--font-body);color:var(--ink)">Version 0.2</span></div>
+      </div>
+      <div style="border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--surface);padding:24px">
+        <h2 style="margin:0 0 14px;font-family:var(--font-display);font-weight:400;font-size:22px;color:var(--gold)">In this guide</h2>
+        <nav style="display:grid;gap:10px;font:400 15px/1.5 var(--font-body)">
+          <a href="#" style="color:var(--muted);border-left:2px solid var(--gold);padding-left:10px">Play online: the browser build</a>
+          <a href="#" style="color:var(--muted);padding-left:12px">Download: the packages</a>
+          <a href="#" style="color:var(--muted);padding-left:12px">Switching without losing saves</a>
+        </nav>
+      </div>
+      <div style="border:1px solid var(--border);border-radius:var(--radius-lg);background:rgba(17,17,27,.62);padding:14px">
+        <p class="kicker" style="margin:0 0 10px;font-size:11px;color:var(--muted)">Sponsored</p>
+        <div style="aspect-ratio:300/250;border:1px dashed var(--border-strong);border-radius:var(--radius-md);display:grid;place-items:center;color:var(--muted);font:400 12px var(--font-mono);letter-spacing:.08em">[AD SLOT 300×250]</div>
+      </div>
+    </aside>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2400}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

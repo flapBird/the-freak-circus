@@ -450,18 +450,9 @@
   "charIndex": {
     "p0": "Mga Tauhan ng The Freak Circus: Sina Pierrot, Harlequin at Iba Pa",
     "p1": "Kilalanin sina Pierrot, Harlequin, Jester, Doctor, at Ticket Taker, at tuklasin ang kanilang personalidad, mga lihim, kuwento, at ugnayan sa The Freak Circus.",
-    "p2": [
-      "每个角色都藏着秘密",
-      "Kilalanin ang mga baluktutong kaluluwa ng The Freak Circus — kung saan bawat tauhan ay may itinatagong lihim, at bawat pagpili ay humihila sa iyo nang mas malalim sa obsesyon."
-    ],
-    "p3": [
-      "Kinukumpirma ng kasalukuyang kuwento",
-      "Kinukumpirma ng kasalukuyang kuwento na sina Pierrot at Harlequin ang mga rival sa paligid ng protagonist. Naroon ang mas malawak na cast ng sirko, ngunit ang eksaktong mga ugnayan nila ay nananatiling bahagi ng kuwentong hindi pa nabubunyag nang buo."
-    ],
-    "p4": [
-      "ANG IBA PANG TAUHAN SA SIRKO",
-      "ANG IBA PANG TAUHAN SA SIRKO · ANG EKSAKTONG MGA UGNAYAN AY HINDI PA BUONG NABUBUNYAG"
-    ]
+    "p2": "Kilalanin ang mga baluktutong kaluluwa ng The Freak Circus — kung saan bawat tauhan ay may itinatagong lihim, at bawat pagpili ay humihila sa iyo nang mas malalim sa obsesyon.",
+    "p3": "Kinukumpirma ng kasalukuyang kuwento na sina Pierrot at Harlequin ang mga rival sa paligid ng protagonist. Naroon ang mas malawak na cast ng sirko, ngunit ang eksaktong mga ugnayan nila ay nananatiling bahagi ng kuwentong hindi pa nabubunyag nang buo.",
+    "p4": "ANG IBA PANG TAUHAN SA SIRKO · ANG EKSAKTONG MGA UGNAYAN AY HINDI PA BUONG NABUBUNYAG"
   },
   "contact": {
     "p0": "Contact ng The Freak Circus at Mga Pagwawasto ng Content",

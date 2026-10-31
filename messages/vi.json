@@ -450,18 +450,9 @@
   "charIndex": {
     "p0": "Nhân vật The Freak Circus: Pierrot, Harlequin & Nhiều Hơn Nữa",
     "p1": "Gặp gỡ Pierrot, Harlequin, Jester, Doctor và Ticket Taker, và khám phá tính cách, bí mật, câu chuyện cùng các mối quan hệ của họ trong The Freak Circus.",
-    "p2": [
-      "每个角色都藏着秘密",
-      "Gặp gỡ những tâm hồn méo mó của The Freak Circus — nơi mỗi nhân vật đều giấu một bí mật, và mỗi lựa chọn kéo bạn sâu hơn vào sự ám ảnh."
-    ],
-    "p3": [
-      "Cốt truyện hiện tại xác nhận",
-      "Cốt truyện hiện tại xác nhận Pierrot và Harlequin là những đối thủ cạnh tranh xoay quanh nhân vật chính. Các thành viên còn lại của rạp xiếc đều xuất hiện, nhưng những kết nối chính xác của họ vẫn là một phần của câu chuyện còn đang hé lộ."
-    ],
-    "p4": [
-      "NHỮNG NGƯỜI CÒN LẠI TRONG RẠP XIẾC",
-      "NHỮNG NGƯỜI CÒN LẠI TRONG RẠP XIẾC · CÁC MỐI LIÊN KẾT CHÍNH XÁC CHƯA ĐƯỢC HÉ LỘ HOÀN TOÀN"
-    ]
+    "p2": "Gặp gỡ những tâm hồn méo mó của The Freak Circus — nơi mỗi nhân vật đều giấu một bí mật, và mỗi lựa chọn kéo bạn sâu hơn vào sự ám ảnh.",
+    "p3": "Cốt truyện hiện tại xác nhận Pierrot và Harlequin là những đối thủ cạnh tranh xoay quanh nhân vật chính. Các thành viên còn lại của rạp xiếc đều xuất hiện, nhưng những kết nối chính xác của họ vẫn là một phần của câu chuyện còn đang hé lộ.",
+    "p4": "NHỮNG NGƯỜI CÒN LẠI TRONG RẠP XIẾC · CÁC MỐI LIÊN KẾT CHÍNH XÁC CHƯA ĐƯỢC HÉ LỘ HOÀN TOÀN"
   },
   "contact": {
     "p0": "Liên hệ The Freak Circus & Chỉnh sửa Nội dung",

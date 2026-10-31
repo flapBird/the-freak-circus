@@ -1,0 +1,32 @@
+<!-- @dsCard group="Actions" height=240 -->
+<!doctype html>
+<html data-theme="night">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative&family=Crimson+Text:ital@0;1&family=Courier+Prime&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; padding: 24px; background: var(--bg); display: grid; gap: 16px; justify-items: start; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 52px; padding: .86rem 1.35rem;
+         border-radius: var(--radius-sm); font: 750 15px var(--font-ui); letter-spacing: .01em; text-decoration: none; }
+  .btn-primary { color: var(--on-accent); background: linear-gradient(110deg, var(--gold), var(--ember)); }
+  .btn-secondary { color: var(--on-dark-glass); border: 1px solid rgba(255,255,255,.28); background: rgba(10,8,14,.62); }
+  .btn-ghost { color: var(--gold); background: none; border: none; font: 400 18px var(--font-body); min-height: 44px; padding: 0 .25rem; }
+  .btn-primary:hover, .btn-secondary:hover { transform: translateY(-2px); }
+  .btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  .row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .note { font: 400 13px var(--font-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin: 8px 0 0; }
+</style>
+</head>
+<body>
+  <p class="note">Primary · Secondary</p>
+  <div class="row">
+    <a class="btn btn-primary" href="#">Play here now ↓</a>
+    <a class="btn btn-secondary" href="#">Discover the Story &amp; Cast</a>
+  </div>
+  <p class="note">Text link · hover state</p>
+  <div class="row">
+    <a class="btn-ghost" href="#">Read character story →</a>
+    <a class="btn-ghost" href="#" style="color: var(--gold-soft);">See the full chart →</a>
+  </div>
+</body>
+</html>

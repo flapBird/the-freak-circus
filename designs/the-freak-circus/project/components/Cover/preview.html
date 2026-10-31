@@ -1,0 +1,44 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html data-theme="night">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative&family=Courier+Prime&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: var(--bg); }
+  .stage { position: relative; width: 960px; height: 288px; overflow: hidden; }
+  .name { position: absolute; left: 48px; bottom: 56px; margin: 0; color: var(--ink);
+          font-family: var(--font-display); font-size: 84px; line-height: .92; letter-spacing: -.02em; }
+  .tagline { position: absolute; left: 50px; bottom: 28px; margin: 0; max-width: 440px; color: var(--muted);
+             font: 400 13px/1.5 var(--font-mono); letter-spacing: .08em; }
+  .slab-blood { fill: var(--blood); }
+  .band-gold { fill: var(--gold); rx: var(--radius-lg); }
+  .stripe-ember { fill: var(--ember); }
+  .stripe-gold { fill: var(--gold-deep); }
+  .disc-violet { fill: var(--violet); }
+  .tile-surface { fill: var(--surface); rx: var(--radius-lg); }
+</style>
+<!--
+  derivation:
+  blocks: blood slab 260x288 (bleeds off top+right), gold band 56x224, surface tile 88x88,
+          violet disc r44 — identity hues at full value, weighted to the horror red
+  arrangement: staggered stack bleeding off the top and right edge, the ring lit from one side
+  pattern: big-top poster stripes, five 28px bands (space-5 pitch) in ember/gold —
+           the README's "loud, bold, poster type" row; the stripe pitch is the circus tent read as geometry
+  steps/radii: 28px stripe pitch, 44px disc, radius-lg corners, no hairlines (poster system, not editorial)
+-->
+<svg class="stage" viewBox="0 0 960 288" width="960" height="288" role="img" aria-label="The Freak Circus design system cover">
+  <rect class="slab-blood" x="700" y="0" width="260" height="288"/>
+  <g>
+    <rect class="stripe-ember" x="482" y="0" width="28" height="288"/>
+    <rect class="stripe-gold"   x="538" y="0" width="28" height="288"/>
+    <rect class="stripe-ember"  x="594" y="0" width="28" height="288"/>
+  </g>
+  <rect class="band-gold" x="652" y="32" width="56" height="224"/>
+  <rect class="tile-surface" x="482" y="88" width="88" height="88"/>
+  <circle class="disc-violet" cx="700" cy="64" r="44"/>
+</svg>
+<p class="name">The Freak<br>Circus</p>
+<p class="tagline">A fan-made field guide to the circus of obsession</p>
+</body>
+</html>

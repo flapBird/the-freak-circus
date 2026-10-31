@@ -1,0 +1,38 @@
+{
+  "v": 3,
+  "createdOnFiles": { "v": 1, "at": "2026-10-31T00:00:00Z" },
+  "title": "The Freak Circus 重设计",
+  "launch": { "view": "canvas" },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": { "x": 0, "y": 0, "w": 1440, "h": 4160, "expand": "fill", "title": "首页 Home" },
+    "MobileHome.dc.html": { "x": 1520, "y": 0, "w": 390, "h": 844, "title": "首页 · 手机" },
+    "Characters.dc.html": { "x": 0, "y": 3680, "w": 1440, "h": 1900, "expand": "fill", "title": "角色列表" },
+    "CharacterDetail.dc.html": { "x": 1520, "y": 3680, "w": 1440, "h": 2100, "expand": "fill", "title": "角色详情 · Pierrot" },
+    "Blog.dc.html": { "x": 0, "y": 5900, "w": 1440, "h": 1700, "expand": "fill", "title": "博客列表" },
+    "Article.dc.html": { "x": 1520, "y": 5900, "w": 1440, "h": 2400, "expand": "fill", "title": "文章页" },
+    "FanArt.dc.html": { "x": 0, "y": 8420, "w": 1440, "h": 1500, "expand": "fill", "title": "同人画廊" },
+    "Download.dc.html": { "x": 1520, "y": 8420, "w": 1440, "h": 1700, "expand": "fill", "title": "下载页" }
+  },
+  "order": [
+    "Main.dc.html",
+    "MobileHome.dc.html",
+    "Characters.dc.html",
+    "CharacterDetail.dc.html",
+    "Blog.dc.html",
+    "Article.dc.html",
+    "FanArt.dc.html",
+    "Download.dc.html"
+  ],
+  "notes": {
+    "canvas-title": { "x": 0, "y": -300, "text": "The Freak Circus · 重设计画板", "kind": "title1", "maxW": 1910 },
+    "redesign-notes": {
+      "x": 1520, "y": 950, "w": 390,
+      "text": "重设计要点：\n1. 标题统一用 Cinzel Decorative 衬线展示体，内页不再用无衬线渐变标题\n2. 渐变文字只保留给首页 wordmark\n3. 两套色板合并为一套 token（见设计系统）\n4. 博客无封面卡片改为品牌占位样式，不再是纯黑块\n5. 广告位加 Sponsored 玻璃容器，与内容隔离\n6. 圆角统一为 8/12/16/20/pill",
+      "fill": "purple"
+    }
+  },
+  "designSystems": [
+    { "title": "The Freak Circus", "namespace": "tfc", "artifact": "designs/the-freak-circus", "version": null, "copiedAt": "2026-10-31T00:00:00Z" }
+  ]
+}

@@ -450,18 +450,9 @@
   "charIndex": {
     "p0": "Personajes de The Freak Circus: Pierrot, Harlequin y más",
     "p1": "Conoce a Pierrot, Harlequin, Jester, Doctor y Ticket Taker, y explora sus personalidades, secretos, historias y relaciones en The Freak Circus.",
-    "p2": [
-      "每个角色都藏着秘密",
-      "Conoce las almas retorcidas de The Freak Circus, donde cada personaje guarda un secreto y cada decisión te sumerge más en la obsesión."
-    ],
-    "p3": [
-      "La historia actual confirma",
-      "La historia actual confirma a Pierrot y Harlequin como rivales en torno a la protagonista. El resto del reparto circense está presente, pero sus conexiones exactas siguen siendo parte de una historia que aún se está revelando."
-    ],
-    "p4": [
-      "EL RESTO DEL REPARTO DEL CIRCO",
-      "EL RESTO DEL REPARTO DEL CIRCO · CONEXIONES EXACTAS TODAVÍA NO REVELADAS DEL TODO"
-    ]
+    "p2": "Conoce las almas retorcidas de The Freak Circus, donde cada personaje guarda un secreto y cada decisión te sumerge más en la obsesión.",
+    "p3": "La historia actual confirma a Pierrot y Harlequin como rivales en torno a la protagonista. El resto del reparto circense está presente, pero sus conexiones exactas siguen siendo parte de una historia que aún se está revelando.",
+    "p4": "EL RESTO DEL REPARTO DEL CIRCO · CONEXIONES EXACTAS TODAVÍA NO REVELADAS DEL TODO"
   },
   "contact": {
     "p0": "Contacto y correcciones de contenido de The Freak Circus",

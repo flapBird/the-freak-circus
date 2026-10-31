@@ -12,3 +12,8 @@ pnpm-debug.log*
 
 # TypeScript incremental build cache
 tsconfig.tsbuildinfo
+
+# Local design/canvas editors (artifact servers)
+.artifact-server.json
+.artifact-server.log
+comments.json
