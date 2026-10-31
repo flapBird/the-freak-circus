@@ -31,6 +31,7 @@ export default function AdSlot({ className = '', label = 'Advertisement', script
 
   return (
     <aside className={`ad-slot ${className}`} aria-label={label} role="complementary">
+      <p className="ad-slot-label">{label}</p>
       <div id={containerId} ref={containerRef} className="ad-container" />
     </aside>
   );
