@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import FanArtGrid from '@/components/FanArtGrid';
+import AdSlot from '@/components/AdSlot';
+import { NATIVE_AD } from '@/lib/ads';
 import { getFanArt } from '@/data/fan-art';
 import { CharacterSlug, characterCopy, characterSlugs, editorialLocale } from '@/lib/site-content';
 import { buildMetadata, SITE_URL } from '@/lib/seo';
@@ -39,6 +41,10 @@ export default function FanArtPage({ params: { locale }, searchParams }: Props) 
       <p className="fan-art-count" role="status">{selected ? characterCopy[lang][selected].name : tMsg(locale, 'fanArt.p8')} <span>· {items.length} {tMsg(locale, 'fanArt.p9')}</span></p>
       {items.length ? <FanArtGrid key={selected ?? 'all'} items={items} locale={locale} /> : <div className="fan-art-empty"><h2>{tMsg(locale, 'fanArt.p10')}</h2><p>{tMsg(locale, 'fanArt.p11')}</p><Link className="text-link" href={`${prefix}/fan-art`}>{tMsg(locale, 'fanArt.p12')} →</Link></div>}
     </section>
+
+    <div className="page-container">
+      <AdSlot className="inline-ad" label={tMsg(locale, 'landing.adLabel')} {...NATIVE_AD} />
+    </div>
 
     <section className="page-section page-container text-page">
       <article className="longform-copy">

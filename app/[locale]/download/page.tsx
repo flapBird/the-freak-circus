@@ -1,4 +1,7 @@
 import Link from 'next/link';
+import AdSlot from '@/components/AdSlot';
+import { NATIVE_AD } from '@/lib/ads';
+import { tMsg } from '@/lib/messages';
 import { buildMetadata, SITE_URL } from '@/lib/seo';
 import { editorialLocale, OFFICIAL_GAME_URL } from '@/lib/site-content';
 import { CONTENT_WARNINGS, PLATFORMS, SHIPPED_LANGUAGES, VOICE_ACTING } from '@/lib/game-facts';
@@ -47,6 +50,8 @@ export default function DownloadPage({ params: { locale } }: { params: { locale:
             <p>{c.noMirror}</p>
             <ol className="numbered-checklist">{c.steps.map((step) => <li key={step}>{step}</li>)}</ol>
           </article>
+
+          <AdSlot className="inline-ad" label={tMsg(locale, 'landing.adLabel')} {...NATIVE_AD} />
 
           <article className="reference-card">
             <h2>{c.installTitle}</h2>

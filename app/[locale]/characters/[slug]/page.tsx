@@ -2,6 +2,8 @@ import FanArtSection from '@/components/FanArtSection';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import SafeImage from '@/components/SafeImage';
+import AdSlot from '@/components/AdSlot';
+import { NATIVE_AD } from '@/lib/ads';
 import { buildMetadata, SITE_URL } from '@/lib/seo';
 import { tMsg } from '@/lib/messages';
 import { characterCopy, characterSlugs, editorialLocale, type CharacterSlug } from '@/lib/site-content';
@@ -124,6 +126,8 @@ export default function CharacterPage({ params: { locale, slug } }: Props) {
               ) : null}
             </section>
           ))}
+
+          <AdSlot className="inline-ad" label={tMsg(locale, 'landing.adLabel')} {...NATIVE_AD} />
 
           <section className="character-faq">
             <h2>{tMsg(locale, 'guide.faq')}</h2>

@@ -1,4 +1,6 @@
 import SafeImage from '@/components/SafeImage';
+import AdSlot from '@/components/AdSlot';
+import { NATIVE_AD } from '@/lib/ads';
 import { COMMUNITY_POSTS } from '@/data/community-posts';
 import { buildMetadata, SITE_URL } from '@/lib/seo';
 import { tMsg } from '@/lib/messages';
@@ -34,6 +36,10 @@ export default function CommunityPage({ params: { locale } }: PageProps) {
           <p className="page-hero-lead">{tMsg(locale, 'community.x1')}</p>
         </div>
       </header>
+
+      <div className="page-container">
+        <AdSlot className="inline-ad" label={tMsg(locale, 'landing.adLabel')} {...NATIVE_AD} />
+      </div>
 
       <section className="page-section page-container community-feed-section">
         {posts.length > 0 ? (

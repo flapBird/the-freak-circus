@@ -347,6 +347,9 @@ button:focus-visible,
 .home-native-ad { position: absolute; top: 4.25rem; right: max(1rem, calc((100vw - 1360px) / 2)); z-index: 4; display: flex; flex-direction: column; gap: 10px; width: 328px; min-width: 328px; max-width: 328px; padding: 14px; border: 1px solid var(--color-border); border-radius: 16px; background: rgba(17,17,27,.62); backdrop-filter: blur(6px); overflow: hidden; }
 .ad-slot-label { margin: 0; color: var(--color-muted); font: 400 11px var(--font-mono, "Courier Prime", monospace); letter-spacing: .18em; text-transform: uppercase; }
 .home-native-ad .ad-container { width: 300px; height: 360px; min-width: 300px; min-height: 360px; max-width: 300px; max-height: 360px; overflow: hidden; }
+/* In-flow native banner used on inner pages: same glass card as the home slot, but it sits inside the content column instead of floating beside the hero. */
+.inline-ad { display: flex; flex-direction: column; gap: 10px; width: 100%; max-width: 728px; margin: 2.75rem auto; padding: 14px; border: 1px solid var(--color-border); border-radius: 16px; background: rgba(17,17,27,.62); overflow: hidden; }
+.inline-ad .ad-container { width: 100%; min-height: 250px; overflow: hidden; }
 .button-primary, .button-secondary { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 52px; padding: .86rem 1.35rem; border-radius: 8px; font: 750 .96rem ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; letter-spacing: .01em; text-decoration: none; transition: transform .2s, border-color .2s, background .2s; }
 .button-primary { color: #100a0e; background: linear-gradient(110deg, #f0c56b, #ff7c72); }
 .button-secondary { color: #fff; border: 1px solid rgba(255,255,255,.28); background: rgba(10,8,14,.62); }
@@ -820,6 +823,7 @@ button:focus-visible,
     overflow: hidden;
   }
   .home-native-ad [class*="__bn-container"] { flex: 1 1 50% !important; width: 50% !important; max-width: 50% !important; }
+  .inline-ad { margin: 2rem auto; padding: 10px; }
   .play-stage .game-player:not(.game-player--fullscreen) > button:first-child,
   .play-stage .game-player:not(.game-player--fullscreen) .game-wrapper { aspect-ratio: 4 / 3; max-height: none; }
   .home-hero { min-height: 0; }

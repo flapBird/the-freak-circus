@@ -1,6 +1,8 @@
 import { tMsg } from '@/lib/messages';
 import Link from 'next/link';
 import SafeImage from '@/components/SafeImage';
+import AdSlot from '@/components/AdSlot';
+import { NATIVE_AD } from '@/lib/ads';
 import { getBlogPosts } from '@/lib/blog-posts';
 import { buildMetadata, SITE_URL } from '@/lib/seo';
 import { BLOG_TRANSLATED_LOCALES } from '@/lib/blog-posts';
@@ -35,6 +37,10 @@ export default async function BlogPage({ params: { locale } }: Props) {
           </p>
         </div>
       </header>
+
+      <div className="page-container">
+        <AdSlot className="inline-ad" label={tMsg(locale, 'landing.adLabel')} {...NATIVE_AD} />
+      </div>
 
       <section className="page-section page-container" aria-label={zh ? '文章列表' : 'Article list'}>
         <div className="blog-card-grid">

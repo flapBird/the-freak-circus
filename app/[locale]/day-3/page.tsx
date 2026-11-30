@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import SchemaMarkup from '@/components/SchemaMarkup';
+import AdSlot from '@/components/AdSlot';
+import { NATIVE_AD } from '@/lib/ads';
 import { buildMetadata, SITE_URL } from '@/lib/seo';
 import { editorialLocale, OFFICIAL_GAME_URL } from '@/lib/site-content';
 import { COMMUNITY_LAST_CHECKED } from '@/data/community-posts';
@@ -138,6 +140,8 @@ export default function DayThreePage({ params: { locale } }: Props) {
                 {zh ? '在社区查看本期更新' : 'View this update in Community'} →
               </Link>
             </article>
+
+            <AdSlot className="inline-ad" label={tMsg(locale, 'landing.adLabel')} {...NATIVE_AD} />
 
             <article className="reference-card" id="timeline">
               <h2>{c.timelineTitle}</h2>

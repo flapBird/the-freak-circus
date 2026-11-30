@@ -1,4 +1,6 @@
 import Link from 'next/link';
+import AdSlot from '@/components/AdSlot';
+import { NATIVE_AD } from '@/lib/ads';
 import { buildMetadata, SITE_URL } from '@/lib/seo';
 import { editorialLocale } from '@/lib/site-content';
 import { CORE_LOCALES } from '@/lib/content-availability';
@@ -71,6 +73,8 @@ export default function AboutPage({ params: { locale } }: { params: { locale: st
           <p>
             {tMsg(locale, 'about.x8')}
           </p>
+
+          <AdSlot className="inline-ad" label={tMsg(locale, 'landing.adLabel')} {...NATIVE_AD} />
 
           <h2>{tMsg(locale, 'about.s6')}</h2>
           <p>

@@ -1,6 +1,9 @@
 import Link from 'next/link';
+import { Fragment } from 'react';
 import SafeImage from '@/components/SafeImage';
 import SchemaMarkup from '@/components/SchemaMarkup';
+import AdSlot from '@/components/AdSlot';
+import { NATIVE_AD } from '@/lib/ads';
 import { type GuidePage, type EditorialLocale } from '@/lib/topic-content';
 import { tMsg } from '@/lib/messages';
 import { SOURCES, sourceUrl, type SourceKey } from '@/lib/game-facts';
@@ -113,20 +116,26 @@ export default function GuidePageLayout({ page, locale, lang, pathSlug, image, e
         </aside>
 
         <article className="guide-article">
-          {page.sections.map((section) => (
-            <section key={section.heading} className="guide-section">
-              <h2>{section.heading}</h2>
-              {section.paragraphs.map((paragraph, index) => (
-                <p key={index}>{paragraph}</p>
-              ))}
-              {section.list ? (
-                <ul className="guide-list">
-                  {section.list.map((item, index) => (
-                    <li key={index}>{item}</li>
-                  ))}
-                </ul>
+          {page.sections.map((section, sectionIndex) => (
+            <Fragment key={section.heading}>
+              <section className="guide-section">
+                <h2>{section.heading}</h2>
+                {section.paragraphs.map((paragraph, index) => (
+                  <p key={index}>{paragraph}</p>
+                ))}
+                {section.list ? (
+                  <ul className="guide-list">
+                    {section.list.map((item, index) => (
+                      <li key={index}>{item}</li>
+                    ))}
+                  </ul>
+                ) : null}
+              </section>
+              {/* One banner per page, dropped after the second section so it lands mid-read. */}
+              {sectionIndex === 1 ? (
+                <AdSlot className="inline-ad" label={tMsg(locale, 'landing.adLabel')} {...NATIVE_AD} />
               ) : null}
-            </section>
+            </Fragment>
           ))}
 
           <section className="guide-section guide-faq">

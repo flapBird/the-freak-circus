@@ -3,6 +3,9 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import SafeImage from '@/components/SafeImage';
 import SchemaMarkup from '@/components/SchemaMarkup';
+import AdSlot from '@/components/AdSlot';
+import { NATIVE_AD } from '@/lib/ads';
+import { tMsg } from '@/lib/messages';
 import { getAllSlugs, getBlogPosts, getPostBySlug } from '@/lib/blog-posts';
 import { buildMetadata, SITE_URL } from '@/lib/seo';
 import { BLOG_LOCALES } from '@/lib/content-availability';
@@ -130,6 +133,8 @@ export default async function BlogPostPage({ params: { locale, slug } }: Props) 
                   ))}
                 </div>
               </section>
+
+              <AdSlot className="inline-ad" label={tMsg(locale, 'landing.adLabel')} {...NATIVE_AD} />
             </aside>
           </div>
         </div>

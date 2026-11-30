@@ -1,4 +1,6 @@
 import SchemaMarkup from '@/components/SchemaMarkup';
+import AdSlot from '@/components/AdSlot';
+import { NATIVE_AD } from '@/lib/ads';
 import { getNewsPosts } from '@/lib/news';
 import { buildMetadata, SITE_URL } from '@/lib/seo';
 import { tMsg } from '@/lib/messages';
@@ -80,6 +82,10 @@ export default function UpdatesPage({ params: { locale } }: Props) {
             </article>
           ))}
         </section>
+
+        <div className="page-container">
+          <AdSlot className="inline-ad" label={tMsg(locale, 'landing.adLabel')} {...NATIVE_AD} />
+        </div>
       </main>
     </>
   );

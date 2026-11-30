@@ -4,6 +4,7 @@ import SafeImage from '@/components/SafeImage';
 import SchemaMarkup from './SchemaMarkup';
 import GameEmbed from './GameEmbed';
 import AdSlot from './AdSlot';
+import { NATIVE_AD } from '@/lib/ads';
 import { getNewsPosts } from '@/lib/news';
 import {
   CharacterSlug,
@@ -183,8 +184,8 @@ export default function HomeContent({ locale }: { locale: string }) {
         <AdSlot
           className="home-native-ad"
           label={tMsg(locale, 'landing.adLabel')}
-          scriptSrc="https://bauval.org/21/ad3a879f7acefad94dcedffe0b2a6b57"
-          containerId="container-ad3a879f7acefad94dcedffe0b2a6b57"
+          scriptSrc={NATIVE_AD.scriptSrc}
+          containerId={NATIVE_AD.containerId}
         />
 
         <section className="page-section page-container faq-section">
